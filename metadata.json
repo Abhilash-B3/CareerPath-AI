@@ -1,0 +1,8 @@
+{
+  "name": "CareerPath AI",
+  "description": "Intelligent career guidance and skill-gap analysis platform for engineering students, featuring standardized assessments across 6 core technical domains.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
